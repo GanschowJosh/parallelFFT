@@ -1,5 +1,9 @@
 # Parallel Short Time Fourier Transform
 
+This is a parallelized version of the radix-2 Cooley-Tukey algorithm written in C++ with MPI and OpenMP versions. Created for my Operating Systems and Parallel Programming class (CSC718). 
+
+There is a report demonstrating scaling with different numbers of processes/threads.
+
 ## Build
 
 ```sh
